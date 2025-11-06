@@ -1,0 +1,4 @@
+rootProject.name = 'design-model-learn'
+include 'creational-design'
+include '1-singleton-pattern'
+include '2-factory-method-pattern'
